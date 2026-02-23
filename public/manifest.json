@@ -1,0 +1,21 @@
+{
+  "name": "RSS Flow",
+  "short_name": "RSS Flow",
+  "description": "Modern RSS Aggregator with AI Insights",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#10B981",
+  "icons": [
+    {
+      "src": "https://picsum.photos/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

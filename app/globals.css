@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #F8F9FA;
+  --color-bg-secondary: #FFFFFF;
+  --color-text-primary: #1A1A1A;
+  --color-text-secondary: #4B5563;
+  --color-border-primary: rgba(0, 0, 0, 0.05);
+  --color-accent-primary: #10B981;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --bg-primary: #F8F9FA;
+  --bg-secondary: #FFFFFF;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4B5563;
+  --border-primary: rgba(0, 0, 0, 0.05);
+  --accent-primary: #10B981;
+}
+
+[data-theme='dark'] {
+  --bg-primary: #0F172A;
+  --bg-secondary: #1E293B;
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --border-primary: rgba(255, 255, 255, 0.1);
+  --accent-primary: #10B981;
+}
+
+[data-theme='sepia'] {
+  --bg-primary: #F4ECD8;
+  --bg-secondary: #FCF5E5;
+  --text-primary: #5B4636;
+  --text-secondary: #705C4E;
+  --border-primary: rgba(91, 70, 54, 0.1);
+  --accent-primary: #8B4513;
+}
+
+/* Map variables to Tailwind colors in v4 */
+@utility bg-bg-primary {
+  background-color: var(--bg-primary);
+}
+@utility bg-bg-secondary {
+  background-color: var(--bg-secondary);
+}
+@utility text-text-primary {
+  color: var(--text-primary);
+}
+@utility text-text-secondary {
+  color: var(--text-secondary);
+}
+@utility border-border-primary {
+  border-color: var(--border-primary);
+}
+@utility text-accent-primary {
+  color: var(--accent-primary);
+}
+@utility bg-accent-primary {
+  background-color: var(--accent-primary);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--border-primary);
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
